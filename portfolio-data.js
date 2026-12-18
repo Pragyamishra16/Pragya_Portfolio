@@ -1,8 +1,8 @@
 window.portfolioData = {
   person: {
     name: "Pragya Mishra",
-    email: "",
-    linkedin: "",
+    email: "pragya16mishra5@gmail.com",
+    linkedin: "https://www.linkedin.com/in/pragya-mishra-68476b439",
     github: "https://github.com/Pragyamishra16",
     resume: "",
     contactEndpoint: "",
